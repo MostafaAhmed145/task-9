@@ -1,0 +1,71 @@
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.toScrollTop{
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    border: none;
+    outline: none;
+    right: 20px;
+    bottom: 10px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    display: none;
+}
+
+.allContent{
+    overflow: hidden;
+}
+
+
+.contentRow{
+    animation-name: colmnAnimet;
+    animation-timing-function: linear;
+    animation-duration: 15000ms;
+    animation-fill-mode: inherit;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+
+.contentRow:hover{
+    animation-play-state: paused;
+}
+
+@keyframes colmnAnimet {
+    0%{
+        transform: translateX(100%);
+    }
+
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+.innarContent{
+    transition: all 0.7s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) , 0 10px 20px rgba(0, 0, 0, 0.15);
+    background-color: #102540;
+    color: white;
+}
+
+.innarContent  h2 {
+color: #f87060;
+}
+
+.innarContent:hover{
+    transform: scale(1.07);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5) , 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.scil{
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* .purchasing .innarContent{
+    
+} */
+
